@@ -1,0 +1,75 @@
+@model DSW1_T2_GantuDiego.Models.Vehiculo
+
+<link rel="stylesheet" href="~/css/vehiculos.css" asp-append-version="true" />
+
+@{
+    var claseEstado = Model.Estado == "Disponible"
+        ? "badge-disponible"
+        : Model.Estado == "Reservado"
+            ? "badge-reservado"
+            : "badge-mantenimiento";
+}
+
+<div class="vehiculos-wrapper">
+    <div class="vehiculos-header">
+        <div>
+            <h2 class="vehiculos-title">Detalle del Vehículo</h2>
+            <p class="vehiculos-subtitle">Consulta de información y gestión de reserva</p>
+        </div>
+        <a asp-action="Index" class="btn-action btn-secondary-custom">Volver al listado</a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert-banner">@TempData["Mensaje"]</div>
+    }
+
+    <div class="card-panel">
+        <div class="detalle-grid">
+            <div class="detalle-item">
+                <span class="detalle-label">Id</span>
+                <span class="detalle-valor">@Model.Id</span>
+            </div>
+            <div class="detalle-item">
+                <span class="detalle-label">Placa</span>
+                <span class="detalle-valor">@Model.Placa</span>
+            </div>
+            <div class="detalle-item">
+                <span class="detalle-label">Marca</span>
+                <span class="detalle-valor">@Model.Marca</span>
+            </div>
+            <div class="detalle-item">
+                <span class="detalle-label">Modelo</span>
+                <span class="detalle-valor">@Model.Modelo</span>
+            </div>
+            <div class="detalle-item">
+                <span class="detalle-label">Año</span>
+                <span class="detalle-valor">@Model.Anio</span>
+            </div>
+            <div class="detalle-item">
+                <span class="detalle-label">Precio</span>
+                <span class="detalle-valor">S/ @Model.Precio.ToString("N2")</span>
+            </div>
+            <div class="detalle-item">
+                <span class="detalle-label">Estado</span>
+                <span class="badge-estado @claseEstado">@Model.Estado</span>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            @if (Model.Estado == "Disponible")
+            {
+                <form asp-action="Reservar" asp-route-id="@Model.Id" method="post" class="d-inline">
+                    <button type="submit" class="btn-action btn-success-custom">Reservar Vehículo</button>
+                </form>
+            }
+            @if (Model.Estado == "Reservado")
+            {
+                <form asp-action="FinalizarReserva" asp-route-id="@Model.Id" method="post" class="d-inline">
+                    <button type="submit" class="btn-action btn-primary-custom">Finalizar Reserva</button>
+                </form>
+            }
+            <a asp-action="Index" class="btn-action btn-secondary-custom">Volver al listado</a>
+        </div>
+    </div>
+</div>

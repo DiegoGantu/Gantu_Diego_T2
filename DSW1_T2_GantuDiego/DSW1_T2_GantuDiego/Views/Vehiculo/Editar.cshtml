@@ -1,0 +1,65 @@
+@model DSW1_T2_GantuDiego.Models.Vehiculo
+
+<link rel="stylesheet" href="~/css/vehiculos.css" asp-append-version="true" />
+
+<div class="vehiculos-wrapper">
+    <div class="vehiculos-header">
+        <div>
+            <h2 class="vehiculos-title">Editar Vehículo</h2>
+            <p class="vehiculos-subtitle">Actualice la información o el estado del vehículo seleccionado</p>
+        </div>
+        <a asp-action="Index" class="btn-action btn-secondary-custom">Volver al listado</a>
+    </div>
+
+    <div class="card-panel">
+        <form asp-action="Editar" method="post">
+            <div asp-validation-summary="ModelOnly" class="validation-msg"></div>
+            <input asp-for="Id" type="hidden" />
+
+            <div class="form-group">
+                <label asp-for="Placa" class="form-label"></label>
+                <input asp-for="Placa" class="form-control-custom" />
+                <span asp-validation-for="Placa" class="validation-msg"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Marca" class="form-label"></label>
+                <input asp-for="Marca" class="form-control-custom" />
+                <span asp-validation-for="Marca" class="validation-msg"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Modelo" class="form-label"></label>
+                <input asp-for="Modelo" class="form-control-custom" />
+                <span asp-validation-for="Modelo" class="validation-msg"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Anio" class="form-label">Año</label>
+                <input asp-for="Anio" type="number" class="form-control-custom" />
+                <span asp-validation-for="Anio" class="validation-msg"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Precio" class="form-label"></label>
+                <input asp-for="Precio" type="number" step="0.01" class="form-control-custom" />
+                <span asp-validation-for="Precio" class="validation-msg"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Estado" class="form-label"></label>
+                <select asp-for="Estado" class="form-control-custom">
+                    <option value="Disponible">Disponible</option>
+                    <option value="Reservado">Reservado</option>
+                    <option value="Mantenimiento">Mantenimiento</option>
+                </select>
+                <span asp-validation-for="Estado" class="validation-msg"></span>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-action btn-primary-custom">Actualizar Vehículo</button>
+                <a asp-action="Index" class="btn-action btn-secondary-custom">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>

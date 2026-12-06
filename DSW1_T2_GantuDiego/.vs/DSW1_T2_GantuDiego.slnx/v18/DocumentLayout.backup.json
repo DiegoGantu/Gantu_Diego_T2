@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\views\\vehiculo\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\views\\vehiculo\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\views\\vehiculo\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\views\\vehiculo\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\views\\vehiculo\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\views\\vehiculo\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\controllers\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\controllers\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\services\\vehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\services\\vehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\services\\ivehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\services\\ivehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\repositories\\vehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\repositories\\vehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\repositories\\ivehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\repositories\\ivehiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\wwwroot\\css\\vehiculos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\wwwroot\\css\\vehiculos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|c:\\users\\dell\\downloads\\gantu_diego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego\\dsw1_t2_gantudiego.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{039591CB-E212-4725-8078-50917645FD9C}|DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj|solutionrelative:dsw1_t2_gantudiego\\dsw1_t2_gantudiego.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VehiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Controllers\\VehiculoController.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Controllers\\VehiculoController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Controllers\\VehiculoController.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Controllers\\VehiculoController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAwGQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:59:16.055Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Crear.cshtml",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Crear.cshtml",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T20:04:02.059Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Detalle.cshtml",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Detalle.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwEoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T20:05:20.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T20:09:24.001Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwFkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T20:03:09.297Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Editar.cshtml",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\Vehiculo\\Editar.cshtml",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Views\\Vehiculo\\Editar.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T20:04:46.906Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T20:09:22.872Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:11:53.515Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IVehiculoService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Services\\IVehiculoService.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Services\\IVehiculoService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Services\\IVehiculoService.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Services\\IVehiculoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:58:24.158Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Models\\Vehiculo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:56:00.738Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:10:08.441Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IVehiculoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Repositories\\IVehiculoRepository.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Repositories\\IVehiculoRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Repositories\\IVehiculoRepository.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Repositories\\IVehiculoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:57:25.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-06T20:09:57.479Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "vehiculos.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\wwwroot\\css\\vehiculos.css",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\wwwroot\\css\\vehiculos.css",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\wwwroot\\css\\vehiculos.css",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\wwwroot\\css\\vehiculos.css",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAAwB8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-06T20:08:06.862Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VehiculoService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Services\\VehiculoService.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Services\\VehiculoService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Services\\VehiculoService.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Services\\VehiculoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:58:41.615Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-06T20:06:12.362Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Program.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Program.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:52:20.043Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\appsettings.json",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\appsettings.json",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-06T19:47:52.901Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VehiculoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Repositories\\VehiculoRepository.cs",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\Repositories\\VehiculoRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\Repositories\\VehiculoRepository.cs",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\Repositories\\VehiculoRepository.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:57:44.605Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DSW1_T2_GantuDiego",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj",
+              "RelativeDocumentMoniker": "DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Gantu_Diego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj",
+              "RelativeToolTip": "DSW1_T2_GantuDiego\\DSW1_T2_GantuDiego.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-06T20:06:09.613Z",
+              "EditorCaption": "",
+              "OwnerCaption": "DSW1_T2_GantuDiego"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

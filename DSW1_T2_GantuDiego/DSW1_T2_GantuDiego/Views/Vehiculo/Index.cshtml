@@ -1,0 +1,90 @@
+@model IEnumerable<DSW1_T2_GantuDiego.Models.Vehiculo>
+
+<link rel="stylesheet" href="~/css/vehiculos.css" asp-append-version="true" />
+
+<div class="vehiculos-wrapper">
+    <div class="vehiculos-header">
+        <div>
+            <h2 class="vehiculos-title">Gestión de Vehículos</h2>
+            <p class="vehiculos-subtitle">Mantenimiento, búsqueda y control de disponibilidad</p>
+        </div>
+        <a asp-action="Crear" class="btn-action btn-primary-custom">+ Registrar Vehículo</a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert-banner">@TempData["Mensaje"]</div>
+    }
+
+    <div class="card-panel">
+        <form asp-action="Buscar" method="get" class="search-form">
+            <div class="form-group">
+                <label for="marca" class="form-label">Marca</label>
+                <input id="marca" type="text" name="marca" value="@ViewBag.Marca" placeholder="Ej. Toyota" class="form-control-custom" />
+            </div>
+            <div class="form-group">
+                <label for="modelo" class="form-label">Modelo</label>
+                <input id="modelo" type="text" name="modelo" value="@ViewBag.Modelo" placeholder="Ej. Corolla" class="form-control-custom" />
+            </div>
+            <button type="submit" class="btn-action btn-primary-custom">Buscar</button>
+            <a asp-action="Index" class="btn-action btn-secondary-custom">Limpiar</a>
+        </form>
+    </div>
+
+    <div class="card-panel">
+        <div class="table-responsive-custom">
+            <table class="vehiculos-table">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Placa</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Año</th>
+                        <th>Precio</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        @foreach (var item in Model)
+                        {
+                            var claseEstado = item.Estado == "Disponible"
+                                ? "badge-disponible"
+                                : item.Estado == "Reservado"
+                                    ? "badge-reservado"
+                                    : "badge-mantenimiento";
+
+                            <tr>
+                                <td>@item.Id</td>
+                                <td><strong>@item.Placa</strong></td>
+                                <td>@item.Marca</td>
+                                <td>@item.Modelo</td>
+                                <td>@item.Anio</td>
+                                <td>S/ @item.Precio.ToString("N2")</td>
+                                <td><span class="badge-estado @claseEstado">@item.Estado</span></td>
+                                <td>
+                                    <div class="acciones-grupo">
+                                        <a asp-action="Detalle" asp-route-id="@item.Id" class="btn-action btn-info-custom">Detalle</a>
+                                        <a asp-action="Editar" asp-route-id="@item.Id" class="btn-action btn-warning-custom">Editar</a>
+                                        <form asp-action="Eliminar" asp-route-id="@item.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn-action btn-danger-custom">Eliminar</button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="8" class="empty-state">No hay vehículos registrados con los criterios actuales.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
